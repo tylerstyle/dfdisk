@@ -3,11 +3,11 @@
     "dfcore": {
       "flake": false,
       "locked": {
-        "lastModified": 1792422363,
-        "narHash": "sha256-3YuDlCcEZkLknfkEpHKLDKEQ0KIzMLY3wE0gEB96IgY=",
+        "lastModified": 1796679955,
+        "narHash": "sha256-/z5B1YFEWZoECWThasMnEvraIFZhoGr01+rGuuzLRPA=",
         "owner": "tylerstyle",
         "repo": "dfcore",
-        "rev": "d2d9fcecf150965cbce075366cf15b2813a77a14",
+        "rev": "a720f293842999590cb4a48574c9c03d8bfa985b",
         "type": "github"
       },
       "original": {
@@ -36,11 +36,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1795234589,
-        "narHash": "sha256-f/VVvxf5RsQgWVhUtefoca5ktVg0DA2bnkMOcmSnozo=",
+        "lastModified": 1796087880,
+        "narHash": "sha256-P2MPChVGraSc3Lt8RCUpTwu07reSinLxqmVV/rzq2io=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2786a2a72088ecf32aea5b3ec52099e6a7cff78f",
+        "rev": "c555305170f8bdcc9d420912c04cdf3d6d61d08c",
         "type": "github"
       },
       "original": {

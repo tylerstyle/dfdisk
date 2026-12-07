@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.3] - 2026-12-07
+
+### Changed
+
+- **Dependencies updated, RustSec advisories cleared.** Updated `serde_json` to
+  1.0.157 (clearing RUSTSEC-2026-0649 and RUSTSEC-2026-0650), `pin-project-lite`
+  to 0.2.19 (replacing yanked 0.2.18), and all other semver-compatible locked
+  crates (including `clap` 4.6.10, `jiff` 1.1.0, `sha2` 0.11.3, `getrandom`
+  0.4.4, `memchr` 2.8.4, `pest` 2.9.7; `dfcore` bumped to 0.2.1). No change in
+  behaviour, report format, CLI, or MSRV (1.88). No pending stable major-version
+  updates on direct dependencies (transitive `sha2` 0.10 via `dfcore` remains
+  unchanged).
+- **Flake inputs updated.** Updated `flake.lock`: `dfcore` locked to `a720f29`
+  (`v0.2.1`) and `nixpkgs` to nixos-unstable 2026-12-01 (`c555305`).
+
 ## [0.2.2] - 2026-11-23
 
 ### Changed
