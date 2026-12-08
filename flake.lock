@@ -3,11 +3,11 @@
     "dfcore": {
       "flake": false,
       "locked": {
-        "lastModified": 1796679955,
-        "narHash": "sha256-/z5B1YFEWZoECWThasMnEvraIFZhoGr01+rGuuzLRPA=",
+        "lastModified": 1796730148,
+        "narHash": "sha256-2kWC6pyXItywEhmZxjm4SEg/aaAb2wUWqhUOsVkpq3w=",
         "owner": "tylerstyle",
         "repo": "dfcore",
-        "rev": "a720f293842999590cb4a48574c9c03d8bfa985b",
+        "rev": "899a66c00a156be71d58b1884c26fbf85fb9a885",
         "type": "github"
       },
       "original": {
