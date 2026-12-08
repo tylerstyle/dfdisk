@@ -59,7 +59,7 @@ let
 in
 rustPlatform.buildRustPackage (finalAttrs: {
   pname = "dfdisk";
-  version = "0.2.3";
+  version = "0.2.4";
 
   inherit src;
   sourceRoot = "dfdisk-src/dfdisk";

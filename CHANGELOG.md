@@ -5,6 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.2.4] - 2026-12-08
+
+### Changed
+
+- **Shared safety core updated (`dfcore` 0.2.2).** Updated `dfcore` to 0.2.2
+  (`899a66c`, moving `dfcore` onto `sha2` 0.11 / `digest` 0.11). This removes
+  `sha2` 0.10, `digest` 0.10, and `generic-array` 0.14 from the compiled
+  dependency graph (they remain in `Cargo.lock` only under inactive optional
+  `ratatui-termwiz` backend entries). No change in behaviour, hashes, report
+  format, CLI, or MSRV (1.88).
+
 ## [0.2.3] - 2026-12-07
 
 ### Changed
